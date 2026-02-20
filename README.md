@@ -1,9 +1,7 @@
-# <center>안녕하세요.🙋 프론트엔드 개발자 석상환입니다. </center>
+# <div align="center">안녕하세요.🙋 프론트엔드 개발자 석상환입니다. </div>
 
-<center>
 
-</center>
-# 석상환 | Front-End Developer
+<b>석상환 | Front-End Developer</b>
 
 ### 🚀 Professional Summary
 - **7년 차 프론트엔드 개발자**로서 대규모 서비스 마이그레이션과 글로벌 이커머스 시스템 구축을 리딩해왔습니다.
