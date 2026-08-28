@@ -83,4 +83,4 @@
 
 - **Email:** bdoi2214@gmail.com
 - **Portfolio:** https://seoksanghwan-portfolio.vercel.app/about
-- **LinkedIn:** https://www.linkedin.com/in/sanghwan-seok-202938171/
+- **LinkedIn:** [https://www.linkedin.com/in/sanghwan-seok-202938171/](https://www.linkedin.com/in/%EC%83%81%ED%99%98-%EC%84%9D-202938171/)
