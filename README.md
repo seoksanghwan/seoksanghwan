@@ -23,8 +23,8 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Portfolio](https://github.com/seoksanghwan/seoksanghwan-portfolio)** | Notion API를 헤드리스 CMS로 활용한 개인 포트폴리오. ISR 기반 정적 생성과 Notion 데이터 파싱 레이어를 직접 구성했습니다. | `Next.js` `TypeScript` `Tailwind` `Notion API` `Vercel` |
-| **[Live Portfolio ↗](https://seoksanghwan-portfolio.vercel.app/projects)** | 실무 프로젝트 상세 기록 — Marvelous Designer 리뉴얼, 글로벌 결제·구독, 트라이얼 CTA A/B 테스트, 성능 최적화 | — |
+| **[Portfolio](https://github.com/seoksanghwan/seoksanghwan-portfolio)** | Notion API를 헤드리스 CMS로 활용한 개인 포트폴리오. 프로젝트 목록과 상세 내용을 서버에서 조회하고, 상세 내용은 모달로 보여줍니다. | `Next.js` `TypeScript` `Tailwind` `Notion API` `Vercel` |
+| **[Live Portfolio ↗](https://www.seoksanghwan.com/projects)** | 실무 프로젝트 상세 기록 — Marvelous Designer 리뉴얼, 글로벌 결제·구독, 트라이얼 CTA A/B 테스트, CLOVER 어드민 이관, 성능 최적화 | — |
 
 > 회사 프로젝트 코드는 비공개 저장소에 있어, 상세 기록은 위 포트폴리오에서 확인하실 수 있습니다.
 
@@ -70,6 +70,7 @@
 - Zendesk · MailChimp 등 외부 솔루션 API 통합 및 Node.js 기반 마이그레이션으로 운영 자동화
 - 5개 자사 서비스 **통합 로그인(SSO)** 프론트엔드 설계 및 학생 인증 자동화 → 연간 운영 **150시간 절감**, **CS 문의 30% 감소**
 - 사내 어드민 **CLOVER 인보이스·기간별 매출 화면 개발**. 미리보기·PDF·인쇄의 A4 페이지 나눔을 통일하고 줄 잘림을 해결
+- 레거시 세일즈 어드민의 회원·라이선스·조직 관리 화면을 CLOVER로 옮기는 작업을 구현하고, 프론트엔드 연동을 신규 어드민 API로 전환
 
 ---
 
@@ -83,5 +84,5 @@
 ### 📫 Contact
 
 - **Email:** bdoi2214@gmail.com
-- **Portfolio:** https://seoksanghwan-portfolio.vercel.app/about
+- **Portfolio:** https://www.seoksanghwan.com/about
 - **LinkedIn:** [https://www.linkedin.com/in/sanghwan-seok-202938171/](https://www.linkedin.com/in/%EC%83%81%ED%99%98-%EC%84%9D-202938171/)
