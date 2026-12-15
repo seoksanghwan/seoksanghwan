@@ -39,7 +39,7 @@
 | **Styling & UI** | ![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=flat-square&logo=styled-components&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white) |
 | **Infra & Integrations** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white) ![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white) ![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=flat-square&logo=zendesk&logoColor=white) |
 | **DX & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Chromatic](https://img.shields.io/badge/Chromatic-FC521F?style=flat-square&logo=chromatic&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
-| **AI Tools** | ![Claude Code](https://img.shields.io/badge/Claude_Code-6F5965?style=flat-square) |
+| **AI Tools** | ![Claude Code](https://img.shields.io/badge/Claude_Code-6F5965?style=flat-square) ![Cursor](https://img.shields.io/badge/Cursor-242424?style=flat-square) |
 
 ---
 
@@ -69,8 +69,9 @@
 **🔗 System Integration**
 - Zendesk · MailChimp 등 외부 솔루션 API 통합 및 Node.js 기반 마이그레이션으로 운영 자동화
 - 5개 자사 서비스 **통합 로그인(SSO)** 프론트엔드 설계 및 학생 인증 자동화 → 연간 운영 **150시간 절감**, **CS 문의 30% 감소**
-- **사내 어드민 CLOVER 개발 · 레거시 어드민 이관**: 레거시 회원·라이선스·조직 관리 화면 이관을 구현하고, 프론트엔드 연동을 신규 어드민 API로 전환
-- 기간별 매출 조회·엑셀 내보내기와 기업 도메인 관리 화면을 개발하고, 인보이스 미리보기·PDF·인쇄의 A4 페이지 나눔을 통일
+- **사내 어드민 CLOVER 개발 · 레거시 어드민 이관**: 회원·라이선스·조직·인보이스·매출 통계 **5개 영역**을 CLOVER로 옮기고, 회원 생성·상세 수정, EndUser 추가, 조직 수정을 신규 어드민 API로 전환
+- EndUser를 전용 화면에서 최대 **999개**까지 일괄 생성하고 ID를 미리 확인하도록 개선. 라이선스 저장은 여러 요청에서 한 번으로 통합
+- 기간별 매출 조회·엑셀 내보내기를 이관하고 기업 이메일 도메인 차단 관리 화면을 개발. 인보이스 미리보기·PDF·인쇄의 A4 페이지 나눔을 통일
 
 ---
 
@@ -85,4 +86,5 @@
 
 - **Email:** bdoi2214@gmail.com
 - **Portfolio:** https://www.seoksanghwan.com/about
+- **[이력서 (PDF)](https://www.seoksanghwan.com/resume.pdf)**
 - **LinkedIn:** [https://www.linkedin.com/in/sanghwan-seok-202938171/](https://www.linkedin.com/in/%EC%83%81%ED%99%98-%EC%84%9D-202938171/)
